@@ -1,0 +1,6 @@
+IPR Management using Blockchain - Base Paper
+
+Abstract:
+Intellectual Property Rights (IPR) protection is critical for creators and organizations, but current centralized systems face issues such as forgery, opaque ownership history, and disputes over provenance. This paper proposes a decentralized IPR Management System using blockchain technology and distributed file storage. The system records metadata and cryptographic hashes of assets on a permissioned/public blockchain, while storing bulky files off-chain on IPFS. Smart contracts handle registration, timestamping, verification, licensing, and royalty conditions. The solution guarantees immutability, transparent ownership history, and automated licensing workflows. Proof-of-concept implementation uses Solidity smart contracts (Ethereum-compatible), Hardhat for development, Node.js backend for API, React frontend for user interactions, IPFS for file storage, and Ethers.js to interact with the blockchain. Experiments demonstrate secure registration, immutable ownership proof, straightforward licensing via contracts, and tamper detection via hash mismatch. The paper concludes with advantages, limitations, and directions for future work such as cross-chain interoperability and legal integration.
+
+(Use this file as the base paper content; expand references as needed.)

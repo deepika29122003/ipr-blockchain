@@ -1,0 +1,1 @@
+{ "name": "ipr-blockchain", "version":"0.1.0", "devDependencies": { "@nomicfoundation/hardhat-toolbox":"^2.0.0", "hardhat":"^2.16.0" }, "scripts": { "test": "hardhat test" } }
